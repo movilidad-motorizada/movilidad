@@ -66,5 +66,57 @@
 
 <script src="js/scriptUsuario.js" type="module"></script>
 
+
+<!-- Modal de archivos del paciente -->
+<div id="modalArchivosPaciente" class="modal-archivos">
+
+    <div class="modal-archivos-contenido">
+
+        <div class="modal-archivos-header">
+            <div>
+                <h2>📁 Archivos del paciente</h2>
+                <p id="nombrePacienteArchivos"></p>
+            </div>
+
+            <button class="cerrar-modal-archivos"
+                    onclick="cerrarModalArchivos()">
+                &times;
+            </button>
+        </div>
+
+        <div class="modal-archivos-body">
+
+            <!-- Subir archivos -->
+            <div class="zona-subida-archivos">
+                <label for="inputArchivosPaciente">
+                    <span>📤</span>
+                    <strong>Subir nuevos archivos</strong>
+                    <small>Selecciona uno o varios archivos</small>
+                </label>
+
+                <input type="file"
+                       id="inputArchivosPaciente"
+                       multiple>
+            </div>
+
+            <!-- Listado -->
+            <h3>Documentos almacenados</h3>
+
+            <div id="listaArchivosPaciente">
+                <p>Cargando archivos...</p>
+            </div>
+
+        </div>
+
+        <div class="modal-archivos-footer">
+            <button onclick="cerrarModalArchivos()">
+                Cerrar
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
 </body>
 </html>

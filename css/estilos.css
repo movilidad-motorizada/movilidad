@@ -784,3 +784,178 @@
     font-size: 3rem;
     margin-bottom: 15px;
 }
+
+
+/* Fondo del modal */
+.modal-archivos {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 9999;
+
+    justify-content: center;
+    align-items: center;
+}
+
+/* Ventana */
+.modal-archivos-contenido {
+    background: white;
+    width: 90%;
+    max-width: 750px;
+    max-height: 85vh;
+    overflow-y: auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+}
+
+/* Cabecera */
+.modal-archivos-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.modal-archivos-header h2 {
+    margin: 0;
+}
+
+.modal-archivos-header p {
+    margin: 8px 0 0;
+    color: #666;
+}
+
+.cerrar-modal-archivos {
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Contenido */
+.modal-archivos-body {
+    padding: 20px;
+}
+
+/* Zona de subida */
+.zona-subida-archivos {
+    background: #f5f7fa;
+    border: 2px dashed #b8c5d6;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.zona-subida-archivos label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.zona-subida-archivos span {
+    font-size: 35px;
+}
+
+.zona-subida-archivos small {
+    color: #666;
+}
+
+.zona-subida-archivos input {
+    margin-top: 15px;
+}
+
+/* Listado */
+#listaArchivosPaciente {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.archivo-paciente-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.archivo-paciente-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    overflow-wrap: anywhere;
+}
+
+.archivo-paciente-acciones {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.archivo-paciente-acciones button {
+    cursor: pointer;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn-descargar-archivo {
+    background: #198754;
+    color: white;
+}
+
+.btn-eliminar-archivo {
+    background: #dc3545;
+    color: white;
+}
+
+/* Pie */
+.modal-archivos-footer {
+    padding: 15px 20px;
+    border-top: 1px solid #ddd;
+    text-align: right;
+}
+
+.modal-archivos-footer button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .archivo-paciente-item {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .archivo-paciente-acciones {
+        justify-content: flex-end;
+    }
+}
+
+/* Corregir el color de los nombres de archivos */
+.archivo-paciente-info {
+    color: #333333 !important;
+}
+
+.archivo-paciente-info strong {
+    color: #222222 !important;
+}
+
+.archivo-paciente-info small {
+    color: #666666 !important;
+}
+
+/* Corregir el texto de la zona de subida */
+.zona-subida-archivos label {
+    color: #333333 !important;
+}
+
+.zona-subida-archivos strong {
+    color: #333333 !important;
+}
