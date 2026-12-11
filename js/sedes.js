@@ -10,8 +10,8 @@ const poblacionInput = document.getElementById("poblacion");
 const sedeIdInput = document.getElementById("sedeId");
 const formTitle = document.getElementById("formTitle");
 
-const listaEnlaces = ["indexUsuario.html", "sedes.html", "pacientes.html", "gestion.html"];
-const nombreEnlaces = ["Datos Pacientes", "Sedes", "Pacientes", "Gestión"];
+const listaEnlaces = ["indexUsuario.html", "sedes.html", "pacientes.html", "gestion.html", "documentos.html"];
+const nombreEnlaces = ["Datos Pacientes", "Sedes", "Pacientes", "Gestión", "Documentos"];
 
 document.addEventListener("DOMContentLoaded", () => {
     agregarOpcionesAdmin();

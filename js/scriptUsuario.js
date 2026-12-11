@@ -7,8 +7,8 @@ const firebaseConfig = {
     //databaseURL: "https://movilidad-motorizada-default-rtdb.europe-west1.firebasedatabase.app/"
     databaseURL: "https://proyecto-movilidad-18726-default-rtdb.europe-west1.firebasedatabase.app/"
 };
-const listaEnlaces = ["sedes.html", "pacientes.html", "gestion.html"];
-const nombreEnlaces = ["Sedes", "Pacientes", "Gestión"];
+const listaEnlaces = ["sedes.html", "pacientes.html", "gestion.html", "documentos.html"];
+const nombreEnlaces = ["Sedes", "Pacientes", "Gestión", "Documentos"];
 // ✅ Inicializar Firebase
 const app = initializeApp(firebaseConfig);
 const db = getDatabase(app);
@@ -27,7 +27,6 @@ function agregarOpcionesAdmin() {
     const rol = localStorage.getItem("rolActivo");
     console.log("Rol del usuario activo:", rol); // Depuración  
     const menu = document.querySelector(".menu ul");
-    console.log("Elemento menu:", menu); // Depuración
     let li = document.createElement("li");
     if (rol === "admin") {
         for (let i = 0; i < listaEnlaces.length; i++) {

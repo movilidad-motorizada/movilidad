@@ -1,27 +1,3 @@
-
-/*document.getElementById('altaUsuarioForm').addEventListener('submit', function (e) {
-  e.preventDefault(); // Evita el envío automático del formulario
-
-  const nombre = document.getElementById('nombreUsuario').value.trim();
-  const ssid = document.getElementById('SSID').value.trim();
-  const clave = document.getElementById('clave').value.trim();
-
-  if (nombre === '' || ssid === '' || clave === '') {
-    alert('⚠️ Todos los campos son obligatorios');
-    return;
-  }
-
-  // Si llega aquí, el formulario es válido
-  alert('✅ Usuario creado correctamente');
-
-  // Aquí puedes llamar a tu lógica de creación de usuario
-  // crearUsuario(nombre, ssid, clave);
-
-  // Limpieza opcional del formulario
-  this.reset();
-});
-*/
-
 const listaEnlaces = ["indexUsuario.html", "sedes.html", "pacientes.html", "gestion.html"];
 const nombreEnlaces = ["Datos Pacientes", "Sedes", "Pacientes", "Gestión"];
 

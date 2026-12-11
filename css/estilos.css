@@ -723,3 +723,64 @@
   color: white;
   text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
 }
+
+/* CONTENEDOR PRINCIPAL */
+.documentos-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #0b2f57;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.documentos-container h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+/* GRID DE DOCUMENTOS */
+.documentos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* TARJETA */
+.documento-card {
+    background: #2147b0;
+    border-radius: 12px;
+    padding: 20px;
+    min-height: 150px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    transition: all 0.3s ease;
+}
+
+.documento-card:hover {
+    background: #2f5fdd;
+    transform: translateY(-5px);
+}
+
+/* ENLACE */
+.documento-card a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+/* ICONO */
+.documento-icono {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}

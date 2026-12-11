@@ -19,8 +19,8 @@ function encriptarPassword(password) {
   return CryptoJS.AES.encrypt(password, SECRET_KEY).toString();
 }
 
-const listaEnlaces = ["sedes.html", "pacientes.html", "gestion.html"];
-const nombreEnlaces = ["Sedes", "Pacientes", "Gestión"];
+const listaEnlaces = ["sedes.html", "pacientes.html", "gestion.html", "documentos.html"];
+const nombreEnlaces = ["Sedes", "Pacientes", "Gestión", "Documentos"];
 
 document.addEventListener("DOMContentLoaded", () => {
     establecerUsuario();
