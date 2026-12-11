@@ -38,6 +38,14 @@ function agregarOpcionesAdmin() {
             `;
             menu.appendChild(li);
         }
+    }else{
+        li = document.createElement("li");
+            const enlace = "documentos.html";
+            const nombre = "Documentos";
+            li.innerHTML = `
+                <a href="${enlace}">${nombre}</a>
+            `;
+            menu.appendChild(li);
     }
 }
 

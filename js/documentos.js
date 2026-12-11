@@ -80,6 +80,14 @@ function agregarOpcionesAdmin() {
             `;
             menu.appendChild(li);
         }
+    }else{
+        li = document.createElement("li");
+            const enlace = "indexUsuario.html";
+            const nombre = "Datos pacientes";
+            li.innerHTML = `
+                <a href="${enlace}">${nombre}</a>
+            `;
+            menu.appendChild(li);
     }
 }
 
