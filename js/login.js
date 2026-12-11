@@ -19,11 +19,20 @@ form.addEventListener("submit", async (e) => {
   e.preventDefault();
   errorMsg.textContent = "";
 
-  const usuarioInput = document.getElementById("usuario").value;
+  const usuarioInput = document.getElementById("usuario").value.trim();
   const passInput = document.getElementById("password").value;
 
   // ⬇️ Buscamos TODOS los usuarios
-  const res = await fetch(`${BASE_URL}.json`);
+  const parametros = new URLSearchParams({
+    orderBy: '"handle"',
+    equalTo: JSON.stringify(usuarioInput)
+});
+
+const url = `${BASE_URL}/usuarios.json?${parametros}`;
+
+  //const res = await fetch(`${BASE_URL}.json`);
+  const res = await fetch(`${BASE_URL}.json?${parametros}`);
+  
   const usuarios = await res.json();
   console.log("Usuarios en la base de datos:", usuarios);
 
