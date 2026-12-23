@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Reajuste de datos | Movilidad Motorizada</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/reajustar-datos.css">
+</head>
+
+<body>
+    <header>
+        <div class="top-logos"><img src="bienestar.jpg" alt="Consejería de Bienestar Social"><img src="maestre.jpg"
+                alt="IES Maestre de Calatrava"><img src="educacion.jpg" alt="Consejería de Educación"></div>
+        <div class="title-container">
+            <h1>Proyecto de Movilidad Motorizada</h1>
+            <h2>Reajuste de datos</h2>
+        </div>
+    </header>
+    <nav class="menu">
+        <ul>
+            <li><a href="indexUsuario.html">← Pacientes</a></li>
+            <li><span id="nombreUsuario">Comprobando sesión…</span></li>
+            <li><button type="button" id="cerrarSesionBtn" class="btn-logout">⛔ Logout</button></li>
+        </ul>
+    </nav>
+    <main class="repair-wrap">
+        <section class="repair-panel warning"><strong>Protección:</strong> los datos del 21-12-2026 no se borran ni se
+            modifican. Revisa la simulación y haz una copia de seguridad antes de crear registros en otras fechas.
+        </section>
+        <section class="repair-panel"><label for="paciente">Paciente</label><select id="paciente" disabled>
+                <option>Esperando autenticación…</option>
+            </select>
+            <div class="repair-actions"><button id="analizar" disabled>1. Analizar sin modificar</button><button
+                    id="exportar" disabled>Descargar informe JSON</button></div>
+            <p id="estado" role="status" aria-live="polite"></p>
+        </section>
+        <section id="resultado" class="repair-panel" hidden>
+            <h2>Simulación</h2>
+            <p id="resumen"></p>
+            <div class="repair-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Fecha (Madrid)</th>
+                            <th>Sesiones</th>
+                            <th>Tiempo acumulado</th>
+                            <th>Destino</th>
+                        </tr>
+                    </thead>
+                    <tbody id="detalle"></tbody>
+                </table>
+            </div>
+            <h3>Incidencias</h3>
+            <ul id="incidencias"></ul><label class="repair-check"><input type="checkbox" id="confirmacion"> He
+                comprobado los datos y tengo una copia de seguridad.</label>
+            <button id="aplicar" disabled>2. Crear registros nuevos</button>
+        </section>
+    </main>
+    <script type="module" src="js/reajustar-datos.js"></script>
+</body>
+
+</html>
